@@ -1,0 +1,36 @@
+{
+  "name": "Syukur Sidiq Nur Alam",
+  "heroImage": "./assets/textures/about-hero.webp",
+  "profilePhoto": "./assets/textures/profile-photo.webp",
+  "bio": "With a passion for technology and a strong educational background, the focus is on contributing skills and knowledge to a dynamic organization. Pursuing an education in Information Technology has resulted in a solid foundation in various IT concepts and technologies. The excitement lies in applying these skills and making a valuable contribution to the success of a team or organization in the IT industry.",
+  "resumeUrl": "#",
+  "socials": [
+    { "platform": "linkedin", "url": "https://www.linkedin.com/in/syukur-sidiq-nur-alam/" },
+    { "platform": "github", "url": "https://github.com/Alam12346" },
+    { "platform": "instagram", "url": "#" }
+  ],
+  "skills": [
+    "HTML", "CSS", "JavaScript", "ReactJS", "Bootstrap",
+    "WordPress", "MySQL", "Android (Kotlin)", "Figma", "Java"
+  ],
+  "education": [
+    {
+      "institution": "Lithan Education",
+      "period": "September 2022 - January 2024 (not continued financial problems)",
+      "program": "Software Engineering | Singapore",
+      "description": "Gained hands-on exposure to a broad range of software engineering disciplines, including front-end and back-end development, API integration, UI/UX design, Quality Assurance, and data analytics."
+    },
+    {
+      "institution": "Universitas Teknologi Bandung",
+      "period": "August 2022 - February 2026",
+      "program": "Computer Science | Bandung, Indonesia",
+      "description": "Advancing my technical expertise and problem-solving skills through a comprehensive Computer Science curriculum, building a strong academic foundation for a career in technology."
+    },
+    {
+      "institution": "Assalaam Bandung High School",
+      "period": "2019 - 2022",
+      "program": "Vocational High School | Bandung, Indonesia",
+      "description": "Majored in Software Engineering (RPL) to establish a solid technical foundation in programming fundamentals, software development, and basic computer science principles."
+    }
+  ]
+}

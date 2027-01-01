@@ -1,0 +1,32 @@
+[
+  {
+    "id": "abyssal-pulse",
+    "title": "Abyssal Pulse",
+    "category": "3D Web Game",
+    "role": "Solo Developer",
+    "summary": "Game survival battle royale 3D bertema laut dalam bioluminescent yang terinspirasi Agar.io & Slither.io dengan sistem auto-sting 3 tier pertumbuhan dan optimasi anti-lag.",
+    "techStack": ["JavaScript", "Three.js", "WebGL", "HTML/CSS"],
+    "repoUrl": "https://github.com/Alam12346/Abyssal-Pulse",
+    "demoUrl": "#"
+  },
+  {
+    "id": "codey",
+    "title": "Codey",
+    "category": "Native Android App",
+    "role": "Mobile Developer",
+    "summary": "Aplikasi belajar Python interaktif dengan kuis & rekomendasi topik otomatis. Diuji alpha/beta dan dievaluasi dengan metode TAM terhadap 130 responden.",
+    "techStack": ["Kotlin", "MVVM", "Retrofit", "Jetpack DataStore", "Coroutines"],
+    "repoUrl": "https://github.com/Yudhistira467/CAPSTONE-PROJEK---CODEY/tree/main/Mobile%20Developer",
+    "demoUrl": "#"
+  },
+  {
+    "id": "classic-portfolio",
+    "title": "Classic Web Portfolio",
+    "category": "Web Front-End",
+    "role": "Front-End Developer",
+    "summary": "Versi klasik statis portofolio pribadi berbasis HTML, CSS, JavaScript, dan Bootstrap.",
+    "techStack": ["HTML", "CSS", "JavaScript", "Bootstrap"],
+    "repoUrl": "https://github.com/Alam12346",
+    "demoUrl": "https://alam12346.github.io/portofolio/"
+  }
+]

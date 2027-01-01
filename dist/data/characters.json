@@ -1,0 +1,29 @@
+[
+  {
+    "id": "char_luffy",
+    "name": "Monkey D. Luffy",
+    "franchise": "One Piece",
+    "borderColor": "#F59E0B",
+    "borderOpacity": 0.5,
+    "soundUrl": "#",
+    "quote": "Kaizoku ou ni ore wa naru!"
+  },
+  {
+    "id": "char_tejo",
+    "name": "Tejo",
+    "franchise": "Valorant",
+    "borderColor": "#F59E0B",
+    "borderOpacity": 0.5,
+    "soundUrl": "#",
+    "quote": "Ready for the drop."
+  },
+  {
+    "id": "char_ronaldo",
+    "name": "Cristiano Ronaldo",
+    "franchise": "Portugal Football",
+    "borderColor": "#F59E0B",
+    "borderOpacity": 0.5,
+    "soundUrl": "#",
+    "quote": "SIUUU!"
+  }
+]
